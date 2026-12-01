@@ -1,0 +1,21 @@
+{
+  "orderId": 1042,
+  "customerId": 18,
+  "status": "shipped",
+  "total": 114.5,
+  "createdAt": "2026-11-28T14:20:00Z",
+  "items": [
+    {
+      "productId": 5,
+      "productName": "Wireless Mouse",
+      "quantity": 1,
+      "unitPrice": 29.5
+    },
+    {
+      "productId": 12,
+      "productName": "Mechanical Keyboard",
+      "quantity": 1,
+      "unitPrice": 85.0
+    }
+  ]
+}
